@@ -1,6 +1,6 @@
 ### Hi, I'm Tom 👋
 
-I build tools that ship, mostly with Claude Code as my pair: a paid desktop app
+I build tools that ship, mostly with Claude Code: a paid desktop app
 for traders, Claude Code infrastructure that keeps AI agents cheap and on-task,
 and Roblox animation pipelines. I measure what my setups do instead of guessing.
 
